@@ -1,0 +1,37 @@
+.navlink {
+    display: inline-block;
+    white-space: nowrap;
+    position: relative;
+  }
+
+  .char-wrap {
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    height: 1em;
+    width: auto;
+  }
+
+  .char-static,
+  .char-anim {
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    text-align: left;
+  }
+
+  .char-static {
+    top: 0;
+    z-index: 1;
+    position: relative !important;
+  }
+
+  .char-anim {
+    top: 100%;
+    z-index: 2;
+  }
+
+  .footer_marque-wrapper {
+    animation-play-state: running !important;
+}
